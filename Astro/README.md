@@ -1,5 +1,7 @@
 # Bungen: Creative Agency Astro Theme
 
+**Live demo:** https://bungen-astro-theme.vercel.app · **Repository:** https://github.com/Strockise/Bungen-Astro-Theme
+
 A theme for marketing, branding, design and development agencies, built with [Astro](https://astro.build).
 Projects and blog posts are managed in [Strapi](https://strapi.io).
 
