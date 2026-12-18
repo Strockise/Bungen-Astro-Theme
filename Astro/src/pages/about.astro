@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/sections/about/Hero.astro';
+import Funfact from '../components/sections/about/Funfact.astro';
+import Approach from '../components/sections/about/Approach.astro';
+import Sponsor from '../components/sections/shared/Sponsor.astro';
+import Team from '../components/sections/about/Team.astro';
+import Award from '../components/sections/about/Award.astro';
+import TestimonialTwo from '../components/sections/about/TestimonialTwo.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+import { pageTitle } from '../config/site';
+---
+
+<BaseLayout title={pageTitle('About')} description={'Meet the Bungen team: a results-driven creative agency blending data, design and communication to build brands that stand out.'} pageId="6946e2943dd0b79a55bff5d2" navVariant>
+  <Hero />
+  <Funfact />
+  <Approach />
+  <Sponsor />
+  <Team />
+  <Award />
+  <TestimonialTwo />
+  <Cta />
+</BaseLayout>

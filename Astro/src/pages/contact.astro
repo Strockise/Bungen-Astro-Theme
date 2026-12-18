@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Contact from '../components/sections/contact/Contact.astro';
+import Faq from '../components/sections/shared/Faq.astro';
+import { pageTitle } from '../config/site';
+---
+
+<BaseLayout title={pageTitle('Contact')} description={'Get in touch with Bungen to start your next branding, design or marketing project.'} pageId="6946e2becfc877b82a4fcacc" navVariant>
+  <Contact />
+  <Faq />
+</BaseLayout>

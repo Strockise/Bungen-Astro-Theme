@@ -1,0 +1,86 @@
+---
+import ProjectStackItem from '../../cms/ProjectStackItem.astro';
+import EmptyState from '../../cms/EmptyState.astro';
+import { getProjects } from '../../../lib/strapi';
+
+const projects = await getProjects();
+---
+
+<section class="project-section">
+  <div class="section-gap section-pd">
+    <div class="w-layout-blockcontainer container-fluid w-container">
+      <div class="project-wrapper">
+        <div class="section-heading-wrap max-w-1300">
+          <div class="section-subtitle-block">
+            <div class="section-subtitle">[  Projects  ]</div>
+            <div class="subtitle-overlay-block"></div>
+          </div>
+          <div class="section-title-block max-w-450">
+            <h2 class="section-title">Creative Projects That Mix Fun and Strategy</h2>
+            <div class="title-overlay-block"></div>
+          </div>
+        </div>
+        <div class="project-content-block">
+          <div class="project-collection-grid">
+            <div data-w-id="19acb9d5-1474-a202-b954-a65b5f0b0847" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="project-collection-block is-1 w-dyn-list">
+              {projects[0] ? (
+                <div role="list" class="project-collection-list w-dyn-items">
+                  <ProjectStackItem project={projects[0]} />
+                </div>
+              ) : (
+                <EmptyState />
+              )}
+            </div>
+            <div data-w-id="ba989bde-e32e-14ef-4db2-6e0a9fa24897" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="project-collection-block is-2 w-dyn-list">
+              {projects[1] ? (
+                <div role="list" class="project-collection-list w-dyn-items">
+                  <ProjectStackItem project={projects[1]} />
+                </div>
+              ) : (
+                <EmptyState />
+              )}
+            </div>
+            <div data-w-id="1b36ba7b-348d-4bae-c162-b13344e174ab" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="project-collection-block is-3 w-dyn-list">
+              {projects[2] ? (
+                <div role="list" class="project-collection-list w-dyn-items">
+                  <ProjectStackItem project={projects[2]} />
+                </div>
+              ) : (
+                <EmptyState />
+              )}
+            </div>
+          </div>
+          <div class="project-collection-grid">
+            <div data-w-id="15396da5-5c04-92cd-c561-71ca70a665fe" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="project-collection-block is-2 w-dyn-list">
+              {projects[3] ? (
+                <div role="list" class="project-collection-list w-dyn-items">
+                  <ProjectStackItem project={projects[3]} />
+                </div>
+              ) : (
+                <EmptyState />
+              )}
+            </div>
+            <div data-w-id="c8b7f72c-e7f0-808e-b5e1-55215f5d0114" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="project-collection-block is-1 w-dyn-list">
+              {projects[4] ? (
+                <div role="list" class="project-collection-list w-dyn-items">
+                  <ProjectStackItem project={projects[4]} />
+                </div>
+              ) : (
+                <EmptyState />
+              )}
+            </div>
+            <div data-w-id="dd9550d0-a25f-8675-0ac2-76b5752d7020" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="project-collection-block is-3 w-dyn-list">
+              {projects[5] ? (
+                <div role="list" class="project-collection-list w-dyn-items">
+                  <ProjectStackItem project={projects[5]} />
+                </div>
+              ) : (
+                <EmptyState />
+              )}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

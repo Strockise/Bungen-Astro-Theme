@@ -1,0 +1,79 @@
+{
+  "kind": "collectionType",
+  "collectionName": "blog_posts",
+  "info": {
+    "singularName": "blog-post",
+    "pluralName": "blog-posts",
+    "displayName": "Blog Post",
+    "description": "Blog articles. Newest entry first on the home page and /blog; each has a detail page at /blog-post/<slug>."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 160
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "mainImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "publishDate": {
+      "type": "date",
+      "required": true
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "category": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "readTime": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "tags": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "content": {
+      "type": "blocks"
+    },
+    "contentImages": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "contentAfterImages": {
+      "type": "blocks"
+    },
+    "metaDescription": {
+      "type": "text",
+      "maxLength": 300
+    }
+  }
+}

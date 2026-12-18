@@ -1,0 +1,44 @@
+---
+import BlogCard from '../../cms/BlogCard.astro';
+import EmptyState from '../../cms/EmptyState.astro';
+import { getBlogPosts } from '../../../lib/strapi';
+
+interface Props {
+  /** The post being viewed: left out of the list. */
+  currentSlug: string;
+}
+
+const { currentSlug } = Astro.props;
+// Four newest posts other than the current one, as in the template.
+const posts = (await getBlogPosts()).filter((post) => post.slug !== currentSlug).slice(0, 4);
+---
+
+<section class="blog-section">
+  <div class="section-gap section-pd">
+    <div class="w-layout-blockcontainer container-fluid w-container">
+      <div class="blog-wrapper">
+        <div class="blog-heading-block">
+          <div class="section-title-block max-w---200">
+            <h2 class="section-title">Related<br>Blogs</h2>
+          </div>
+          <div class="blog-button-block">
+            <a href="/blog" class="link-button w-inline-block">
+              <div class="button-text">See All Blogs</div>
+            </a>
+          </div>
+        </div>
+        <div class="blog-content-block">
+          <div class="blog-collection-block w-dyn-list">
+            {posts.length > 0 ? (
+              <div role="list" class="blog-collection-list w-dyn-items">
+                {posts.map((post) => <BlogCard post={post} />)}
+              </div>
+            ) : (
+              <EmptyState />
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,40 @@
+---
+import BlogCard from '../../cms/BlogCard.astro';
+import EmptyState from '../../cms/EmptyState.astro';
+import { getBlogPosts } from '../../../lib/strapi';
+
+const posts = await getBlogPosts();
+---
+
+<section class="blog-section">
+  <div class="breadcrumb-gap section-pd">
+    <div class="w-layout-blockcontainer container-fluid w-container">
+      <div class="blog-wrapper">
+        <div class="section-heading-wrap bottom-sm-gap">
+          <div class="section-subtitle-block">
+            <div class="section-subtitle">[  Our Blog  ]</div>
+            <div class="subtitle-overlay-block"></div>
+          </div>
+          <div class="section-title-block max-w-330">
+            <h1 class="section-title lg">The Thought Leadership Blog</h1>
+            <div class="title-overlay-block"></div>
+          </div>
+          <div data-w-id="ee49f6c3-92a9-4776-0367-402da55ea5a6" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-page-summary">
+            <h2 class="section-title heading-h1-metrics">Explore how our creative solutionshave brought brands to lifeacross diverse industries.</h2>
+          </div>
+        </div>
+        <div class="blog-content-block">
+          <div class="blog-collection-block w-dyn-list">
+            {posts.length > 0 ? (
+              <div role="list" class="blog-collection-list w-dyn-items">
+                {posts.map((post) => <BlogCard post={post} />)}
+              </div>
+            ) : (
+              <EmptyState />
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

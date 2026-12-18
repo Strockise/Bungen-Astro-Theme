@@ -1,0 +1,28 @@
+---
+import { projectUrl, srcset, type Project } from '../../lib/strapi';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+const href = projectUrl(project);
+const image = project.cardImage ?? project.thumbnail;
+---
+
+<div role="listitem" class="project-collection-item w-dyn-item">
+  <div class="project-card-item-block">
+    <a href={href} class="project-item-image-block w-inline-block">{image && <img src={image.url} loading="lazy" alt={image.alternativeText || 'Project Item Image'} sizes="100vw" srcset={srcset(image)} width={image.width ?? undefined} height={image.height ?? undefined} class="project-item-image" />}</a>
+    <div class="project-item-content-block">
+      <div class="project-item-text-block">
+        <a href={href} class="project-item-title-block w-inline-block">
+          <h3 class="project-item-title-block">{project.name}</h3>
+        </a>
+        <div class="projet-category-text">{project.category}</div>
+      </div>
+      <div class="project-item-year-block">
+        <div class="project-year">{project.year}</div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,70 @@
+---
+import { renderBlocks } from '../../../lib/blocks';
+import { srcset, type Project } from '../../../lib/strapi';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+const gallery = project.gallery ?? [];
+---
+
+<section class="project-details-section">
+  <div class="breadcrumb-gap section-pd">
+    <div class="w-layout-blockcontainer container-fluid w-container">
+      <div class="project-details-wrapper">
+        <div class="section-heading-wrap hero">
+          <div class="section-subtitle-block">
+            <div class="section-subtitle">[  project details  ]</div>
+            <div class="subtitle-overlay-block"></div>
+          </div>
+          <div class="section-title-block">
+            <h1 class="section-title lg">{project.name}</h1>
+            <div class="title-overlay-block"></div>
+          </div>
+        </div>
+        <div class="project-details-info-block">
+          <div data-w-id="03915b73-8338-9b40-59e4-52d3c79f6fb6" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="single-info-block">
+            <div class="project-info-title">Years</div>
+            <p class="project-info-text">{project.year}</p>
+          </div>
+          <div data-w-id="cb81d070-0671-ff90-e3a9-334902487114" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="single-info-block">
+            <div class="project-info-title">Category</div>
+            <p class="project-info-text">{project.category}</p>
+          </div>
+          <div data-w-id="e5d3b7cb-813b-729d-2700-b8d80b33a121" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="single-info-block">
+            <div class="project-info-title">Client</div>
+            <p class="project-info-text">{project.client}</p>
+          </div>
+          <div data-w-id="925505ba-39c4-77fc-410e-8eb85cd303ae" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="single-info-block">
+            <div class="project-info-title">Location</div>
+            <p class="project-info-text">{project.location}</p>
+          </div>
+        </div>
+        <div class="project-details-content-block">
+          <div class="project-main-image-block">{project.mainImage && <img src={project.mainImage.url} loading="lazy" alt={project.mainImage.alternativeText || ''} sizes="(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px" srcset={srcset(project.mainImage)} width={project.mainImage.width ?? undefined} height={project.mainImage.height ?? undefined} class="project-main-image" />}
+            <div class="image-overlay-block"></div>
+          </div>
+          <div class="project-details-text-block">
+            <div class="project-details-text w-richtext" set:html={renderBlocks(project.content)} />
+          </div>
+          <div data-w-id="6cf791a6-5425-8e45-4058-b5ab9b7bfbfc" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="project-details-image-block">{project.detailImage && <img src={project.detailImage.url} loading="lazy" alt={project.detailImage.alternativeText || 'Project Details Image'} sizes="(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px" srcset={srcset(project.detailImage)} width={project.detailImage.width ?? undefined} height={project.detailImage.height ?? undefined} class="project-details-image-one" />}
+            <div class="project-details-image-collection w-dyn-list">
+              {gallery.length > 0 && (
+                <div role="list" class="project-details-image-list w-dyn-items">
+                  {gallery.map((image) => (
+                    <div role="listitem" class="project-details-image-item w-dyn-item">{image && <img src={image.url} loading="lazy" alt={image.alternativeText || ''} srcset={srcset(image)} width={image.width ?? undefined} height={image.height ?? undefined} class="project-details-image" />}</div>
+                  ))}
+                </div>
+              )}
+            </div>{project.wideImage && <img src={project.wideImage.url} loading="lazy" id="w-node-_1c2cbc7b-1c58-c162-a57d-1a3bd4fedd81-8f70cf0a" alt={project.wideImage.alternativeText || 'Project Details Image'} sizes="(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px" srcset={srcset(project.wideImage)} width={project.wideImage.width ?? undefined} height={project.wideImage.height ?? undefined} class="project-details-image-four" />}
+          </div>
+          <div class="project-details-text-block">
+            <div class="project-details-text w-richtext" set:html={renderBlocks(project.contentAfterImages)} />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

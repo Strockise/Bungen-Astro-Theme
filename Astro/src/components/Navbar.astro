@@ -1,0 +1,79 @@
+---
+import { linkAttrs } from '../lib/links';
+
+interface Props {
+  /** Second header style (every page except Home, Licenses and Style Guide). */
+  variant?: boolean;
+}
+
+const { variant = false } = Astro.props;
+const path = Astro.url.pathname;
+const variantClass = variant ? ' w-variant-3547dc26-aaf7-68f7-555f-9c8ceb90d8ce' : '';
+---
+
+<header data-wf--header-section--variant={variant ? 'varient-2' : 'varient-1'} class="header-section">
+  <div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navbar w-nav">
+    <div class="container-fluid w-container">
+      <div class={`navbar-content-block${variantClass}`}>
+        <div class={`navber-text-block${variantClass}`}>
+          <div class="navber-info-text-block">
+            <div class="navber-info-title">LOCATION</div>
+            <p class="navber-info-text">BANGLADESH – REMOTE WORLDWIDE</p>
+          </div>
+          <div class="navber-info-text-block">
+            <div class="navber-info-title">DESIGNER</div>
+            <p class="navber-info-text">BUNGEN CREATIVE TEAM</p>
+          </div>
+        </div>
+        <a {...linkAttrs('/', path, `navber-logo-block${variantClass} w-inline-block`)}><img src="/images/Bungen-Nav-Logo.svg" loading="lazy" alt="Nav Logo" class="nav-logo"></a>
+        <nav role="navigation" class={`navlink-content-block${variantClass} w-nav-menu`}>
+          <div class="nav-menu-content-block">
+            <div class="navlink-column-block">
+              <a {...linkAttrs('/', path, 'navlink w-nav-link')}>Home</a>
+              <a {...linkAttrs('/about', path, 'navlink w-nav-link')}>About</a>
+              <a {...linkAttrs('/service', path, 'navlink w-nav-link')}>Services</a>
+              <a {...linkAttrs('/project', path, 'navlink w-nav-link')}>Projects</a>
+            </div>
+            <div id="w-node-_9e00ba60-ad93-5dfd-62ea-b8b82ad028ff-8866a3a5" class="navlink-column-block">
+              <a {...linkAttrs('/pricing', path, 'navlink w-nav-link')}>Pricing</a>
+              <a {...linkAttrs('/blog', path, 'navlink w-nav-link')}>Blogs</a>
+              <a {...linkAttrs('/contact', path, 'navlink w-nav-link')}>Contact</a>
+              <a {...linkAttrs('/faqs', path, 'navlink w-nav-link')}>FAQs</a>
+            </div>
+            <div id="w-node-_6dc3564d-153e-d296-7ba6-4a038d21f68c-8866a3a5" class="navlink-column-block">
+              <a href="https://facebook.com" target="_blank" class="navlink sm w-nav-link">Facebook</a>
+              <a href="https://instagram.com" target="_blank" class="navlink sm w-nav-link">Instagram</a>
+              <a href="https://x.com" target="_blank" class="navlink sm w-nav-link">X</a>
+            </div>
+          </div>
+        </nav>
+        <div class={`nav-button-block${variantClass}`}>
+          <a {...linkAttrs('/contact', path, 'primary-button w-inline-block')}>
+            <div class="button-content-block">
+              <div class="button-text">Get started</div>
+            </div>
+          </a>
+        </div>
+        <a {...linkAttrs('/contact', path, `nav-icon-block${variantClass} w-inline-block`)}>
+          <div class="w-embed"><svg width="120" height="128" viewbox="0 0 120 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g clip-path="url(#clip0_153_610)">
+                <path d="M27.8538 102.123L95.9338 34.043" stroke="#1C1C1C" stroke-width="7.80645" stroke-linejoin="round"></path>
+                <path d="M27.8532 34.042L95.9332 34.042L95.9332 102.122" stroke="#1C1C1C" stroke-width="7.80645" stroke-linejoin="round"></path>
+              </g>
+              <defs>
+                <clippath id="clip0_153_610">
+                  <rect width="119.662" height="127.914" fill="white" transform="translate(119.662 127.914) rotate(-180)"></rect>
+                </clippath>
+              </defs>
+            </svg></div>
+        </a>
+        <div data-w-id="df1bede1-b327-106c-b37d-88f88866a3d2" class="menu-button w-nav-button">
+          <div class="menu-button-liner-block">
+            <div class="menu-button-liner is-1"></div>
+            <div class="menu-button-liner is-2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

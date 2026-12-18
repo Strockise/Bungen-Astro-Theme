@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Blog from '../components/sections/blog/Blog.astro';
+import { pageTitle } from '../config/site';
+---
+
+<BaseLayout title={pageTitle('Blog')} description={'Ideas on strategy, design and creativity from the Bungen blog.'} pageId="6946e2dccb96dd8ac56f0c30" navVariant>
+  <Blog />
+</BaseLayout>

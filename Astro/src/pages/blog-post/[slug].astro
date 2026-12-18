@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BlogDetails from '../../components/sections/blog-post/BlogDetails.astro';
+import Blog from '../../components/sections/blog-post/Blog.astro';
+import { formatDate, getBlogPosts, type BlogPost } from '../../lib/strapi';
+import { blocksToText } from '../../lib/blocks';
+
+export async function getStaticPaths() {
+  const posts = await getBlogPosts();
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+interface Props {
+  post: BlogPost;
+}
+
+const { post } = Astro.props;
+// Fallback: title and date first, so every post gets its own description.
+const description =
+  post.metaDescription || [`${post.title} (${formatDate(post.publishDate)}).`, blocksToText(post.content, 110)].filter(Boolean).join(' ');
+---
+
+<BaseLayout title={post.title} description={description} image={post.mainImage?.url} pageId="6946b6730d81aecdfa54e1a6" navVariant>
+  <BlogDetails post={post} />
+  <Blog currentSlug={post.slug} />
+</BaseLayout>

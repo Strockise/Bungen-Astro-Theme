@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectDetails from '../../components/sections/project-detail/ProjectDetails.astro';
+import { getProjects, type Project } from '../../lib/strapi';
+import { blocksToText } from '../../lib/blocks';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project) => ({ params: { slug: project.slug }, props: { project } }));
+}
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+// Fallback: name and category first, so every project gets its own description.
+const description =
+  project.metaDescription ||
+  [`${project.name}${project.category ? ` - ${project.category} project` : ''}.`, blocksToText(project.content, 110)].filter(Boolean).join(' ');
+---
+
+<BaseLayout title={project.name} description={description} image={project.mainImage?.url} pageId="69411a4822d5dd8b8f70cf0a" navVariant>
+  <ProjectDetails project={project} />
+</BaseLayout>

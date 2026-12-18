@@ -1,0 +1,78 @@
+---
+import { renderBlocks } from '../../../lib/blocks';
+import { formatDate, srcset, type BlogPost } from '../../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+}
+
+const { post } = Astro.props;
+const images = post.contentImages ?? [];
+---
+
+<section class="blog-details-section">
+  <div class="breadcrumb-gap section-pd">
+    <div class="container-fluid">
+      <div class="blog-details-wrapper">
+        <div class="section-heading-wrap bottom-sm-gap">
+          <div class="section-subtitle-block">
+            <div class="section-subtitle">[  Blog details  ]</div>
+            <div class="subtitle-overlay-block"></div>
+          </div>
+          <div class="section-title-block">
+            <h1 class="section-title lg">{post.title}</h1>
+            <div class="title-overlay-block"></div>
+          </div>
+        </div>
+        <div class="blog-details-content-block">
+          <div class="blog-main-image-block">{post.mainImage && <img src={post.mainImage.url} loading="lazy" alt={post.mainImage.alternativeText || 'Blog Main Image Block'} sizes="100vw" srcset={srcset(post.mainImage)} width={post.mainImage.width ?? undefined} height={post.mainImage.height ?? undefined} class="blog-main-image" />}
+            <div class="image-overlay-block"></div>
+          </div>
+          <div class="blog-details-text-block">
+            <div class="blog-details-info-block">
+              <div data-w-id="8d75bb75-8015-5f2e-2de9-b12abc515492" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-single-info-block">
+                <div class="blog-info-title">Author:</div>
+                <p class="blog-info-text">{post.author}</p>
+              </div>
+              <div data-w-id="03423324-6059-158c-8569-28a502c345a2" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-single-info-block">
+                <div class="blog-info-title">Published:</div>
+                <p class="blog-info-text">{formatDate(post.publishDate)}</p>
+              </div>
+              <div data-w-id="1dd1ae94-8419-46e2-6f2f-301c1ca46dc5" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-single-info-block">
+                <div class="blog-info-title">Category:</div>
+                <p class="blog-info-text">{post.category}</p>
+              </div>
+              <div data-w-id="dd9116c2-6a8b-8a95-7f7a-37ebd2023ceb" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-single-info-block">
+                <div class="blog-info-title">Read Time:</div>
+                <p class="blog-info-text">{post.readTime}</p>
+              </div>
+              <div data-w-id="9c66f9f1-931a-8594-6ea0-eac508802430" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-single-info-block">
+                <div class="blog-info-title">Tags:</div>
+                <p class="blog-info-text">{post.tags}</p>
+              </div>
+            </div>
+            <div class="blog-details-text-wrap">
+              <div data-w-id="0026db31-2163-6f20-5734-98ae21b48eb3" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-details-rich-text-block">
+                <div class="blog-details-text w-richtext" set:html={renderBlocks(post.content)} />
+              </div>
+              <div data-w-id="0e3a54a8-d458-d37d-453a-e19f870ecadf" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-details-image-block">
+                <div class="blog-details-image-collection-block w-dyn-list">
+                  {images.length > 0 && (
+                    <div role="list" class="blog-details-image-collection-list w-dyn-items">
+                      {images.map((image) => (
+                        <div role="listitem" class="blog-details-image-collection-item w-dyn-item">{image && <img src={image.url} loading="lazy" alt={image.alternativeText || ''} sizes="100vw" srcset={srcset(image)} width={image.width ?? undefined} height={image.height ?? undefined} class="blog-details-image" />}</div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </div>
+              <div data-w-id="03653865-eb58-7b95-b628-e7d0b74df093" style="-webkit-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 60px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);opacity:0" class="blog-details-rich-text-block">
+                <div class="blog-details-text w-richtext" set:html={renderBlocks(post.contentAfterImages)} />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

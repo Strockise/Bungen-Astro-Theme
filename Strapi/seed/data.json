@@ -1,0 +1,3908 @@
+{
+  "projects": [
+    {
+      "name": "Vivid Gallery",
+      "slug": "vivid-gallery",
+      "category": "Illustration",
+      "year": "2022",
+      "client": "Alicia Torres",
+      "location": "Remote / Global",
+      "cardImage": "porject-sm-thumbnail-6-m.webp",
+      "thumbnail": "project-thumbnial-5-r.webp",
+      "mainImage": "project-main-image-5-m.webp",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ABOUT THE PROJECT"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks is an outdoor construction company specializing in custom decks, patios, and outdoor spaces. The goal of this project was to create a strong brand identity and an engaging online presence that reflects quality craftsmanship and professionalism. Zenith Decks is a premium outdoor construction brand focused on creating beautiful, durable, and functional decks and outdoor living spaces tailored to each client’s lifestyle and preferences. The purpose of this project was to develop a strong brand identity and a high-quality digital presence that truly represents the craftsmanship and attention to detail the company brings to every project. Zenith Decks previously had a very limited online footprint, which made it difficult for potential customers to learn about its services or trust the brand at first glance. Our goal was to rebuild the company’s image from the ground up by designing a professional visual identity, structuring clear service information, and creating a website that communicates trust, quality, and reliability from the moment users land on the page."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE PROBLEM"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks had limited online visibility and no strong brand identity. Their previous website was outdated and lacked professional design, which resulted in low customer trust and poor lead generation. The business also lacked a consistent visual style across marketing platforms."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our marketing agency created a full digital transformation for Zenith Decks:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A modern, clean website design"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "New logo concept and branding style"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "SEO-friendly website structure"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Optimized service pages"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional image layout and portfolio"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Contact & quote request system"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE RESULTS"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Increased website engagement by 70%"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Higher customer inquiries"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Improved Google search ranking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strong professional appearance"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better trust from new client"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        }
+      ],
+      "detailImage": "project-details-image-1.jpg",
+      "gallery": [
+        "project-details-image-2.jpg",
+        "project-details-image-3.jpg"
+      ],
+      "wideImage": "project-details-image-4.jpg",
+      "contentAfterImages": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "To solve this challenge, we began by creating a clean and modern brand style that reflected the natural, outdoor lifestyle that Zenith Decks stands for. This included choosing strong, earthy colors, designing a professional logo concept, and selecting typography that balances elegance with durability. From there, we focused on building a user-friendly website that highlights completed projects, explains services clearly, and makes it easy for customers to request quotes or get in touch. The website structure was carefully planned to ensure visitors can easily navigate through service pages, photo galleries, and contact forms without confusion. Special attention was given to mobile responsiveness so that the site works perfectly on phones, tablets, and desktops, ensuring a smooth experience for every visitor."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In addition to design improvements, we optimized the website for search engines to help Zenith Decks rank higher in local searches and attract organic leads. SEO techniques such as optimized headings, clean page structure, and fast loading speeds were implemented to increase visibility and improve performance. We also focused on building trust by adding testimonial sections, project galleries, and strong call-to-action placements that guide visitors toward contacting the company. The result was not just a good-looking website, but a powerful marketing tool that works 24/7 to represent the Zenith Decks brand and generate inquiries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "As a result of this transformation, Zenith Decks now has a professional digital presence that reflects the quality of its real-world work. The brand image appears stronger, customer trust has increased, and the business has begun receiving more inquiries from people looking for reliable outdoor construction services. This project successfully turned Zenith Decks from a simple service provider into a polished, market-ready brand with a presence that stands out in a competitive industry. The final outcome demonstrates how strong design, smart marketing strategy, and clear communication can elevate a business and create real growth opportunities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Solaris Tech",
+      "slug": "solaris-tech",
+      "category": "UI/UX",
+      "year": "2024",
+      "client": "Alicia Torres",
+      "location": "Remote / Global",
+      "cardImage": "porject-sm-thumbnail-5.jpg",
+      "thumbnail": "project-thumbnial-4.jpg",
+      "mainImage": "project-main-image-4.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ABOUT THE PROJECT"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks is an outdoor construction company specializing in custom decks, patios, and outdoor spaces. The goal of this project was to create a strong brand identity and an engaging online presence that reflects quality craftsmanship and professionalism. Zenith Decks is a premium outdoor construction brand focused on creating beautiful, durable, and functional decks and outdoor living spaces tailored to each client’s lifestyle and preferences. The purpose of this project was to develop a strong brand identity and a high-quality digital presence that truly represents the craftsmanship and attention to detail the company brings to every project. Zenith Decks previously had a very limited online footprint, which made it difficult for potential customers to learn about its services or trust the brand at first glance. Our goal was to rebuild the company’s image from the ground up by designing a professional visual identity, structuring clear service information, and creating a website that communicates trust, quality, and reliability from the moment users land on the page."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE PROBLEM"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks had limited online visibility and no strong brand identity. Their previous website was outdated and lacked professional design, which resulted in low customer trust and poor lead generation. The business also lacked a consistent visual style across marketing platforms."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our marketing agency created a full digital transformation for Zenith Decks:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A modern, clean website design"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "New logo concept and branding style"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "SEO-friendly website structure"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Optimized service pages"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional image layout and portfolio"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Contact & quote request system"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE RESULTS"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Increased website engagement by 70%"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Higher customer inquiries"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Improved Google search ranking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strong professional appearance"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better trust from new client"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        }
+      ],
+      "detailImage": "project-details-image-1.jpg",
+      "gallery": [
+        "project-details-image-2.jpg",
+        "project-details-image-3.jpg"
+      ],
+      "wideImage": "project-details-image-4.jpg",
+      "contentAfterImages": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "To solve this challenge, we began by creating a clean and modern brand style that reflected the natural, outdoor lifestyle that Zenith Decks stands for. This included choosing strong, earthy colors, designing a professional logo concept, and selecting typography that balances elegance with durability. From there, we focused on building a user-friendly website that highlights completed projects, explains services clearly, and makes it easy for customers to request quotes or get in touch. The website structure was carefully planned to ensure visitors can easily navigate through service pages, photo galleries, and contact forms without confusion. Special attention was given to mobile responsiveness so that the site works perfectly on phones, tablets, and desktops, ensuring a smooth experience for every visitor."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In addition to design improvements, we optimized the website for search engines to help Zenith Decks rank higher in local searches and attract organic leads. SEO techniques such as optimized headings, clean page structure, and fast loading speeds were implemented to increase visibility and improve performance. We also focused on building trust by adding testimonial sections, project galleries, and strong call-to-action placements that guide visitors toward contacting the company. The result was not just a good-looking website, but a powerful marketing tool that works 24/7 to represent the Zenith Decks brand and generate inquiries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "As a result of this transformation, Zenith Decks now has a professional digital presence that reflects the quality of its real-world work. The brand image appears stronger, customer trust has increased, and the business has begun receiving more inquiries from people looking for reliable outdoor construction services. This project successfully turned Zenith Decks from a simple service provider into a polished, market-ready brand with a presence that stands out in a competitive industry. The final outcome demonstrates how strong design, smart marketing strategy, and clear communication can elevate a business and create real growth opportunities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Apex Agency",
+      "slug": "apex-agency",
+      "category": "Marketing",
+      "year": "2025",
+      "client": "Alicia Torres",
+      "location": "Remote / Global",
+      "cardImage": "porject-sm-thumbnail-4.jpg",
+      "thumbnail": "project-thumbnial-6.jpg",
+      "mainImage": "project-main-image-6.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ABOUT THE PROJECT"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks is an outdoor construction company specializing in custom decks, patios, and outdoor spaces. The goal of this project was to create a strong brand identity and an engaging online presence that reflects quality craftsmanship and professionalism. Zenith Decks is a premium outdoor construction brand focused on creating beautiful, durable, and functional decks and outdoor living spaces tailored to each client’s lifestyle and preferences. The purpose of this project was to develop a strong brand identity and a high-quality digital presence that truly represents the craftsmanship and attention to detail the company brings to every project. Zenith Decks previously had a very limited online footprint, which made it difficult for potential customers to learn about its services or trust the brand at first glance. Our goal was to rebuild the company’s image from the ground up by designing a professional visual identity, structuring clear service information, and creating a website that communicates trust, quality, and reliability from the moment users land on the page."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE PROBLEM"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks had limited online visibility and no strong brand identity. Their previous website was outdated and lacked professional design, which resulted in low customer trust and poor lead generation. The business also lacked a consistent visual style across marketing platforms."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our marketing agency created a full digital transformation for Zenith Decks:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A modern, clean website design"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "New logo concept and branding style"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "SEO-friendly website structure"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Optimized service pages"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional image layout and portfolio"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Contact & quote request system"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE RESULTS"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Increased website engagement by 70%"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Higher customer inquiries"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Improved Google search ranking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strong professional appearance"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better trust from new client"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        }
+      ],
+      "detailImage": "project-details-image-1.jpg",
+      "gallery": [
+        "project-details-image-2.jpg",
+        "project-details-image-3.jpg"
+      ],
+      "wideImage": "project-details-image-4.jpg",
+      "contentAfterImages": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "To solve this challenge, we began by creating a clean and modern brand style that reflected the natural, outdoor lifestyle that Zenith Decks stands for. This included choosing strong, earthy colors, designing a professional logo concept, and selecting typography that balances elegance with durability. From there, we focused on building a user-friendly website that highlights completed projects, explains services clearly, and makes it easy for customers to request quotes or get in touch. The website structure was carefully planned to ensure visitors can easily navigate through service pages, photo galleries, and contact forms without confusion. Special attention was given to mobile responsiveness so that the site works perfectly on phones, tablets, and desktops, ensuring a smooth experience for every visitor."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In addition to design improvements, we optimized the website for search engines to help Zenith Decks rank higher in local searches and attract organic leads. SEO techniques such as optimized headings, clean page structure, and fast loading speeds were implemented to increase visibility and improve performance. We also focused on building trust by adding testimonial sections, project galleries, and strong call-to-action placements that guide visitors toward contacting the company. The result was not just a good-looking website, but a powerful marketing tool that works 24/7 to represent the Zenith Decks brand and generate inquiries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "As a result of this transformation, Zenith Decks now has a professional digital presence that reflects the quality of its real-world work. The brand image appears stronger, customer trust has increased, and the business has begun receiving more inquiries from people looking for reliable outdoor construction services. This project successfully turned Zenith Decks from a simple service provider into a polished, market-ready brand with a presence that stands out in a competitive industry. The final outcome demonstrates how strong design, smart marketing strategy, and clear communication can elevate a business and create real growth opportunities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ember Fitness",
+      "slug": "ember-fitness",
+      "category": "Mobile App",
+      "year": "2025",
+      "client": "Alicia Torres",
+      "location": "Remote / Global",
+      "cardImage": "porject-sm-thumbnail-3.jpg",
+      "thumbnail": "project-thumbnial-3.jpg",
+      "mainImage": "project-main-image-3.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ABOUT THE PROJECT"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks is an outdoor construction company specializing in custom decks, patios, and outdoor spaces. The goal of this project was to create a strong brand identity and an engaging online presence that reflects quality craftsmanship and professionalism. Zenith Decks is a premium outdoor construction brand focused on creating beautiful, durable, and functional decks and outdoor living spaces tailored to each client’s lifestyle and preferences. The purpose of this project was to develop a strong brand identity and a high-quality digital presence that truly represents the craftsmanship and attention to detail the company brings to every project. Zenith Decks previously had a very limited online footprint, which made it difficult for potential customers to learn about its services or trust the brand at first glance. Our goal was to rebuild the company’s image from the ground up by designing a professional visual identity, structuring clear service information, and creating a website that communicates trust, quality, and reliability from the moment users land on the page."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE PROBLEM"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks had limited online visibility and no strong brand identity. Their previous website was outdated and lacked professional design, which resulted in low customer trust and poor lead generation. The business also lacked a consistent visual style across marketing platforms."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our marketing agency created a full digital transformation for Zenith Decks:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A modern, clean website design"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "New logo concept and branding style"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "SEO-friendly website structure"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Optimized service pages"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional image layout and portfolio"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Contact & quote request system"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE RESULTS"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Increased website engagement by 70%"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Higher customer inquiries"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Improved Google search ranking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strong professional appearance"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better trust from new client"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        }
+      ],
+      "detailImage": "project-details-image-1.jpg",
+      "gallery": [
+        "project-details-image-2.jpg",
+        "project-details-image-3.jpg"
+      ],
+      "wideImage": "project-details-image-4.jpg",
+      "contentAfterImages": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "To solve this challenge, we began by creating a clean and modern brand style that reflected the natural, outdoor lifestyle that Zenith Decks stands for. This included choosing strong, earthy colors, designing a professional logo concept, and selecting typography that balances elegance with durability. From there, we focused on building a user-friendly website that highlights completed projects, explains services clearly, and makes it easy for customers to request quotes or get in touch. The website structure was carefully planned to ensure visitors can easily navigate through service pages, photo galleries, and contact forms without confusion. Special attention was given to mobile responsiveness so that the site works perfectly on phones, tablets, and desktops, ensuring a smooth experience for every visitor."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In addition to design improvements, we optimized the website for search engines to help Zenith Decks rank higher in local searches and attract organic leads. SEO techniques such as optimized headings, clean page structure, and fast loading speeds were implemented to increase visibility and improve performance. We also focused on building trust by adding testimonial sections, project galleries, and strong call-to-action placements that guide visitors toward contacting the company. The result was not just a good-looking website, but a powerful marketing tool that works 24/7 to represent the Zenith Decks brand and generate inquiries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "As a result of this transformation, Zenith Decks now has a professional digital presence that reflects the quality of its real-world work. The brand image appears stronger, customer trust has increased, and the business has begun receiving more inquiries from people looking for reliable outdoor construction services. This project successfully turned Zenith Decks from a simple service provider into a polished, market-ready brand with a presence that stands out in a competitive industry. The final outcome demonstrates how strong design, smart marketing strategy, and clear communication can elevate a business and create real growth opportunities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nova Clinic",
+      "slug": "nova-clinic",
+      "category": "Web Design",
+      "year": "2021",
+      "client": "Alicia Torres",
+      "location": "Remote / Global",
+      "cardImage": "porject-sm-thumbnail-2.jpg",
+      "thumbnail": "project-thumbnial-2.jpg",
+      "mainImage": "project-main-image-2.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ABOUT THE PROJECT"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks is an outdoor construction company specializing in custom decks, patios, and outdoor spaces. The goal of this project was to create a strong brand identity and an engaging online presence that reflects quality craftsmanship and professionalism. Zenith Decks is a premium outdoor construction brand focused on creating beautiful, durable, and functional decks and outdoor living spaces tailored to each client’s lifestyle and preferences. The purpose of this project was to develop a strong brand identity and a high-quality digital presence that truly represents the craftsmanship and attention to detail the company brings to every project. Zenith Decks previously had a very limited online footprint, which made it difficult for potential customers to learn about its services or trust the brand at first glance. Our goal was to rebuild the company’s image from the ground up by designing a professional visual identity, structuring clear service information, and creating a website that communicates trust, quality, and reliability from the moment users land on the page."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE PROBLEM"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks had limited online visibility and no strong brand identity. Their previous website was outdated and lacked professional design, which resulted in low customer trust and poor lead generation. The business also lacked a consistent visual style across marketing platforms."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our marketing agency created a full digital transformation for Zenith Decks:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A modern, clean website design"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "New logo concept and branding style"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "SEO-friendly website structure"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Optimized service pages"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional image layout and portfolio"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Contact & quote request system"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE RESULTS"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Increased website engagement by 70%"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Higher customer inquiries"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Improved Google search ranking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strong professional appearance"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better trust from new client"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        }
+      ],
+      "detailImage": "project-details-image-1.jpg",
+      "gallery": [
+        "project-details-image-2.jpg",
+        "project-details-image-3.jpg"
+      ],
+      "wideImage": "project-details-image-4.jpg",
+      "contentAfterImages": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "To solve this challenge, we began by creating a clean and modern brand style that reflected the natural, outdoor lifestyle that Zenith Decks stands for. This included choosing strong, earthy colors, designing a professional logo concept, and selecting typography that balances elegance with durability. From there, we focused on building a user-friendly website that highlights completed projects, explains services clearly, and makes it easy for customers to request quotes or get in touch. The website structure was carefully planned to ensure visitors can easily navigate through service pages, photo galleries, and contact forms without confusion. Special attention was given to mobile responsiveness so that the site works perfectly on phones, tablets, and desktops, ensuring a smooth experience for every visitor."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In addition to design improvements, we optimized the website for search engines to help Zenith Decks rank higher in local searches and attract organic leads. SEO techniques such as optimized headings, clean page structure, and fast loading speeds were implemented to increase visibility and improve performance. We also focused on building trust by adding testimonial sections, project galleries, and strong call-to-action placements that guide visitors toward contacting the company. The result was not just a good-looking website, but a powerful marketing tool that works 24/7 to represent the Zenith Decks brand and generate inquiries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "As a result of this transformation, Zenith Decks now has a professional digital presence that reflects the quality of its real-world work. The brand image appears stronger, customer trust has increased, and the business has begun receiving more inquiries from people looking for reliable outdoor construction services. This project successfully turned Zenith Decks from a simple service provider into a polished, market-ready brand with a presence that stands out in a competitive industry. The final outcome demonstrates how strong design, smart marketing strategy, and clear communication can elevate a business and create real growth opportunities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zenith Decks",
+      "slug": "zenith-decks",
+      "category": "Branding",
+      "year": "2024",
+      "client": "Alicia Torres",
+      "location": "Remote / Global",
+      "cardImage": "porject-sm-thumbnail-1.jpg",
+      "thumbnail": "project-thumbnial-1.jpg",
+      "mainImage": "project-main-image-1.jpg",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ABOUT THE PROJECT"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks is an outdoor construction company specializing in custom decks, patios, and outdoor spaces. The goal of this project was to create a strong brand identity and an engaging online presence that reflects quality craftsmanship and professionalism. Zenith Decks is a premium outdoor construction brand focused on creating beautiful, durable, and functional decks and outdoor living spaces tailored to each client’s lifestyle and preferences. The purpose of this project was to develop a strong brand identity and a high-quality digital presence that truly represents the craftsmanship and attention to detail the company brings to every project. Zenith Decks previously had a very limited online footprint, which made it difficult for potential customers to learn about its services or trust the brand at first glance. Our goal was to rebuild the company’s image from the ground up by designing a professional visual identity, structuring clear service information, and creating a website that communicates trust, quality, and reliability from the moment users land on the page."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE PROBLEM"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Zenith Decks had limited online visibility and no strong brand identity. Their previous website was outdated and lacked professional design, which resulted in low customer trust and poor lead generation. The business also lacked a consistent visual style across marketing platforms."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Our marketing agency created a full digital transformation for Zenith Decks:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "A modern, clean website design"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "New logo concept and branding style"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "SEO-friendly website structure"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Optimized service pages"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Professional image layout and portfolio"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Contact & quote request system"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE RESULTS"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Increased website engagement by 70%"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Higher customer inquiries"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Improved Google search ranking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strong professional appearance"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better trust from new client"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        }
+      ],
+      "detailImage": "project-details-image-1.jpg",
+      "gallery": [
+        "project-details-image-2.jpg",
+        "project-details-image-3.jpg"
+      ],
+      "wideImage": "project-details-image-4.jpg",
+      "contentAfterImages": [
+        {
+          "type": "heading",
+          "level": 3,
+          "children": [
+            {
+              "type": "text",
+              "text": "THE SOLUTION"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "To solve this challenge, we began by creating a clean and modern brand style that reflected the natural, outdoor lifestyle that Zenith Decks stands for. This included choosing strong, earthy colors, designing a professional logo concept, and selecting typography that balances elegance with durability. From there, we focused on building a user-friendly website that highlights completed projects, explains services clearly, and makes it easy for customers to request quotes or get in touch. The website structure was carefully planned to ensure visitors can easily navigate through service pages, photo galleries, and contact forms without confusion. Special attention was given to mobile responsiveness so that the site works perfectly on phones, tablets, and desktops, ensuring a smooth experience for every visitor."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In addition to design improvements, we optimized the website for search engines to help Zenith Decks rank higher in local searches and attract organic leads. SEO techniques such as optimized headings, clean page structure, and fast loading speeds were implemented to increase visibility and improve performance. We also focused on building trust by adding testimonial sections, project galleries, and strong call-to-action placements that guide visitors toward contacting the company. The result was not just a good-looking website, but a powerful marketing tool that works 24/7 to represent the Zenith Decks brand and generate inquiries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "As a result of this transformation, Zenith Decks now has a professional digital presence that reflects the quality of its real-world work. The brand image appears stronger, customer trust has increased, and the business has begun receiving more inquiries from people looking for reliable outdoor construction services. This project successfully turned Zenith Decks from a simple service provider into a polished, market-ready brand with a presence that stands out in a competitive industry. The final outcome demonstrates how strong design, smart marketing strategy, and clear communication can elevate a business and create real growth opportunities."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blog-posts": [
+    {
+      "title": "How Strategy Shapes Creativity",
+      "slug": "how-strategy-shapes-creativity",
+      "thumbnail": "blog-thumbnail-16.jpg",
+      "mainImage": "blog-main-image-16.jpg",
+      "publishDate": "2025-12-02",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Art of User-Centered Design",
+      "slug": "the-art-of-user-centered-design",
+      "thumbnail": "blog-thumbnail-15.jpg",
+      "mainImage": "blog-main-image-15.jpg",
+      "publishDate": "2025-12-14",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "From Wireframes to Final Product",
+      "slug": "from-wireframes-to-final-product",
+      "thumbnail": "blog-thumbnail-14.jpg",
+      "mainImage": "blog-main-image-14.jpg",
+      "publishDate": "2025-09-09",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UI Trends in 2025: What’s Next",
+      "slug": "ui-trends-in-2025-whats-next",
+      "thumbnail": "blog-thumbnail-13.jpg",
+      "mainImage": "blog-main-image-13.jpg",
+      "publishDate": "2025-05-01",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Art of User-Centered Design",
+      "slug": "the-art-of-user-centered-design-2",
+      "thumbnail": "blog-thumbnail-12.jpg",
+      "mainImage": "blog-main-image-12.jpg",
+      "publishDate": "2025-02-04",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Strategy Shapes Creativity",
+      "slug": "how-strategy-shapes-creativity-2",
+      "thumbnail": "blog-thumbnail-11.jpg",
+      "mainImage": "blog-main-image-11.jpg",
+      "publishDate": "2024-11-06",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "From Wireframes to Final Product",
+      "slug": "from-wireframes-to-final-product-2",
+      "thumbnail": "blog-thumbnail-10.jpg",
+      "mainImage": "blog-main-image-10.jpg",
+      "publishDate": "2024-10-08",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UI Trends in 2025: What’s Next",
+      "slug": "ui-trends-in-2025-whats-next-2",
+      "thumbnail": "blog-thumbnail-9-r.webp",
+      "mainImage": "blog-main-image-9-r.webp",
+      "publishDate": "2024-10-12",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UI Trends in 2025: What’s Next",
+      "slug": "ui-trends-in-2025-whats-next-3",
+      "thumbnail": "blog-thumbnail-8.jpg",
+      "mainImage": "blog-main-image-8.jpg",
+      "publishDate": "2024-09-16",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "From Wireframes to Final Product",
+      "slug": "from-wireframes-to-final-product-3",
+      "thumbnail": "blog-thumbnail-7.jpg",
+      "mainImage": "blog-main-image-7.jpg",
+      "publishDate": "2024-08-06",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Strategy Shapes Creativity",
+      "slug": "how-strategy-shapes-creativity-3",
+      "thumbnail": "blog-thumbnail-6.jpg",
+      "mainImage": "blog-main-image-6.jpg",
+      "publishDate": "2025-06-11",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Art of User-Centered Design",
+      "slug": "the-art-of-user-centered-design-3",
+      "thumbnail": "blog-thumbnail-5.jpg",
+      "mainImage": "blog-main-image-5.jpg",
+      "publishDate": "2025-06-30",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "From Wireframes to Final Product",
+      "slug": "from-wireframes-to-final-product-4",
+      "thumbnail": "blog-thumbnail-4.jpg",
+      "mainImage": "blog-main-image-4.jpg",
+      "publishDate": "2025-06-21",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UI Trends in 2025: What’s Next",
+      "slug": "ui-trends-in-2025-whats-next-4",
+      "thumbnail": "blog-thumbnail-3.jpg",
+      "mainImage": "blog-main-image-3.jpg",
+      "publishDate": "2025-07-15",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Art of User-Centered Design",
+      "slug": "the-art-of-user-centered-design-4",
+      "thumbnail": "blog-thumbnail-2.jpg",
+      "mainImage": "blog-main-image-2.jpg",
+      "publishDate": "2025-08-08",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Strategy Shapes Creativity",
+      "slug": "how-strategy-shapes-creativity-4",
+      "thumbnail": "blog-thumbnail-1-r.webp",
+      "mainImage": "blog-main-image-1-r.webp",
+      "publishDate": "2025-10-19",
+      "author": "Alax Bomm",
+      "category": "How Strategy Shapes Creativity",
+      "readTime": "~5 minutes",
+      "tags": "Color Theory, Visual Design",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Understanding Your Unique Needs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "One size does not fit all in marketing. Every business is different, with its own challenges, goals, and target audience. That's why Markio takes a personalized approach to consulting. We delve deep into understanding your business, its objectives, and the market landscape in which you operate. Our team conducts thorough research and analysis to develop strategies that are custom-tailored to your specific needs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "In today's fast-paced digital world, staying ahead of the curve is essential. At Markio, we pride ourselves on our innovative thinking and forward-looking approach. Our team is constantly exploring new trends, technologies, and strategies to ensure that your marketing efforts remain cutting-edge and impactful. From harnessing the power of AI and machine learning to leveraging the latest social media algorithms, we're always one step ahead."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exploring new trends and emerging platforms"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Implementing data-driven decision-making processes"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Crafting dynamic and interactive content experiences"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Personalizing marketing efforts to target specific audience"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Leveraging the latest advancements in social media algorithms"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contentImages": [
+        "blog-details-image-1.jpg",
+        "blog-details-image-2.jpg"
+      ],
+      "contentAfterImages": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Diversity is at the core of our consulting philosophy. We recognize that effective marketing requires a multifaceted approach that embraces various channels, techniques, and perspectives. Whether it's content strategy, social media management, or traditional advertising, Markio offers a diverse range of solutions to meet your objectives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We understand that ultimately, results matter. That's why all our consulting solutions are designed with measurable outcomes in mind. Whether it's increasing brand awareness, driving website traffic, or improving conversion rates, we provide transparent reporting and analytics to track the success of our strategies. With Markio, you can trust that your marketing investment will yield tangible results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "‍"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Experience the difference that diverse consulting solutions can make for your business. Partner with Markio and unlock the power of strategic marketing expertise tailored to your unique needs. Get in touch with us today to learn more about how we can help elevate your brand and drive success in the ever-evolving world of marketing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

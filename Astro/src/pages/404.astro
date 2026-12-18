@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Authentication from '../components/sections/not-found/Authentication.astro';
+import { pageTitle } from '../config/site';
+---
+
+<BaseLayout noindex title={pageTitle('Not Found')} description={'The page you are looking for could not be found.'} pageId="69405699021f1f2320e95083" navVariant>
+  <Authentication />
+</BaseLayout>

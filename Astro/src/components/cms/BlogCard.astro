@@ -1,0 +1,25 @@
+---
+import { blogPostUrl, formatDate, srcset, type BlogPost } from '../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+  /** Hover interaction on the image (home page only, as in the template). */
+  interactionId?: string;
+}
+
+const { post, interactionId } = Astro.props;
+const href = blogPostUrl(post);
+const image = post.thumbnail;
+---
+
+<div role="listitem" class="blog-collection-item w-dyn-item">
+  <div class="blog-card-item-block">
+    <a aria-label="Blog Item Image Block" href={href} class="blog-item-image-block w-inline-block">{image && <img src={image.url} loading="lazy" data-w-id={interactionId} alt={image.alternativeText || 'Blog Item Image'} sizes="100vw" srcset={srcset(image)} width={image.width ?? undefined} height={image.height ?? undefined} class="blog-item-image" />}</a>
+    <div class="blog-item-content-block">
+      <div class="blog-date-text">{formatDate(post.publishDate)}</div>
+      <a aria-label="Blog Item Title Block" href={href} class="blog-item-title-block w-inline-block">
+        <div class="blog-item-title">{post.title}</div>
+      </a>
+    </div>
+  </div>
+</div>

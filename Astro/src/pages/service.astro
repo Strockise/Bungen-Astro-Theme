@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ServiceHero from '../components/sections/service/ServiceHero.astro';
+import ServiceTwo from '../components/sections/service/ServiceTwo.astro';
+import Process from '../components/sections/service/Process.astro';
+import Sponsor from '../components/sections/shared/Sponsor.astro';
+import Faq from '../components/sections/shared/Faq.astro';
+import Cta from '../components/sections/shared/Cta.astro';
+import { pageTitle } from '../config/site';
+---
+
+<BaseLayout title={pageTitle('Service')} description={'Branding, web design, marketing strategy and development services from Bungen, with a clear process from first call to launch.'} pageId="6946e2a1400b09fb5f07a914" navVariant>
+  <ServiceHero />
+  <ServiceTwo />
+  <Process />
+  <Sponsor />
+  <Faq />
+  <Cta />
+</BaseLayout>

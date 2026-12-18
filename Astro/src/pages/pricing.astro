@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Pricing from '../components/sections/pricing/Pricing.astro';
+import Faq from '../components/sections/shared/Faq.astro';
+import { pageTitle } from '../config/site';
+---
+
+<BaseLayout title={pageTitle('Pricing')} description={'Simple Bungen pricing plans tailored to your business needs, with answers to common questions.'} pageId="6946e2c96b676b905c71919c" navVariant>
+  <Pricing />
+  <Faq />
+</BaseLayout>

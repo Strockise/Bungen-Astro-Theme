@@ -1,0 +1,69 @@
+---
+import { linkAttrs } from '../lib/links';
+import { getBlogPosts, getProjects, blogPostUrl, projectUrl } from '../lib/strapi';
+
+const path = Astro.url.pathname;
+// "Project details" and "Blog details" utility links open one CMS entry, as in the template.
+const [projects, posts] = await Promise.all([getProjects(), getBlogPosts()]);
+const project = projects.find((p) => p.slug === 'zenith-decks') ?? projects[0];
+const post = posts.find((p) => p.slug === 'how-strategy-shapes-creativity-3') ?? posts[0];
+const projectHref = project ? projectUrl(project) : '/project';
+const postHref = post ? blogPostUrl(post) : '/blog';
+---
+
+<section class="footer-section">
+  <div class="w-layout-blockcontainer container-fluid w-container">
+    <div class="footer-wrapper">
+      <div class="footer-top-content-block">
+        <div id="w-node-_56d67021-7418-a1f1-7d05-d9aa5855f0b7-5855f0b3" class="footer-top-text-block">
+          <div class="footer-top-text">let’s<br>check out BUNGEN!</div>
+        </div>
+        <div id="w-node-_56d67021-7418-a1f1-7d05-d9aa5855f0bc-5855f0b3" class="footer-top-link-block">
+          <div class="footer-top-link-column">
+            <div class="footer-top-link-title">Main Pages</div>
+            <a {...linkAttrs('/', path, 'footer-top-link')}>HOME</a>
+            <a {...linkAttrs('/about', path, 'footer-top-link')}>ABOUT</a>
+            <a {...linkAttrs('/service', path, 'footer-top-link')}>SERVICES</a>
+            <a {...linkAttrs('/project', path, 'footer-top-link')}>PROJECTS</a>
+            <a {...linkAttrs('/pricing', path, 'footer-top-link')}>PRICING</a>
+            <a {...linkAttrs('/blog', path, 'footer-top-link')}>BLOG</a>
+            <a {...linkAttrs('/contact', path, 'footer-top-link')}>CONTACT</a>
+            <a {...linkAttrs('/faqs', path, 'footer-top-link')}>FAQs</a>
+          </div>
+          <div class="footer-top-link-column">
+            <div class="footer-top-link-title">Others Pages</div>
+            <a {...linkAttrs(projectHref, path, 'footer-top-link')}>PROJECT DETAILS</a>
+            <a {...linkAttrs(postHref, path, 'footer-top-link')}>BLOG DETAILS</a>
+            <a {...linkAttrs('/early-access', path, 'footer-top-link')}>EARLY ACCESS</a>
+          </div>
+          <div class="footer-top-link-column">
+            <div class="footer-top-link-title">Main Pages</div>
+            <a {...linkAttrs('/style-guide', path, 'footer-top-link')}>STYLE GUIDE</a>
+            <a {...linkAttrs('/changelog', path, 'footer-top-link')}>CHANGELOG</a>
+            <a {...linkAttrs('/licenses', path, 'footer-top-link')}>LICENSE</a>
+            <a {...linkAttrs('/401', path, 'footer-top-link')}>PASSWORD</a>
+            <a {...linkAttrs('/404', path, 'footer-top-link')}>404 PAGE</a>
+          </div>
+        </div>
+        <div href="#" id="w-node-_56d67021-7418-a1f1-7d05-d9aa5855f0e6-5855f0b3" class="footer-star-logo-block"><img src="/images/Footer-Star-Logo.svg" loading="lazy" data-w-id="56d67021-7418-a1f1-7d05-d9aa5855f0e7" alt="Footer Star Logo" class="footer-star-logo"></div>
+      </div>
+      <div class="footer-bottom-content-block">
+        <div class="footer-bottom-text-block">
+          <div id="w-node-_56d67021-7418-a1f1-7d05-d9aa5855f0ea-5855f0b3" class="footer-bottom-link-block">
+            <a href="https://dribbble.com" target="_blank" class="footer-bottom-link">Dribbble</a>
+            <a href="https://linkedin.com" target="_blank" class="footer-bottom-link">LinkedIn</a>
+            <a href="https://x.com" target="_blank" class="footer-bottom-link">X</a>
+          </div>
+          <div id="w-node-_56d67021-7418-a1f1-7d05-d9aa5855f0f1-5855f0b3" class="footer-bottom-link-block">
+            <a {...linkAttrs('/terms-conditions', path, 'footer-bottom-link is-2')}>Terms and conditions.</a>
+            <a {...linkAttrs('/privacy-policy', path, 'footer-bottom-link is-2')}>Privacy policy.</a>
+          </div>
+          <div id="w-node-_56d67021-7418-a1f1-7d05-d9aa5855f0f6-5855f0b3" class="footer-bottom-link-block">
+            <div class="footer-bottom-link-text">Copyright 2025 BUNGEN. All rights reserved. License - Powered by Astro.</div>
+          </div>
+        </div>
+        <div class="footer-logo-block"><img loading="lazy" src="/images/Bungen-Footer-Logo.svg" alt="Footer Logo" class="footer-logo"></div>
+      </div>
+    </div>
+  </div>
+</section>

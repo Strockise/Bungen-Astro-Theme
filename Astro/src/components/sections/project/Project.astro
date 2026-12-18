@@ -1,0 +1,37 @@
+---
+import ProjectCard from '../../cms/ProjectCard.astro';
+import EmptyState from '../../cms/EmptyState.astro';
+import { getProjects } from '../../../lib/strapi';
+
+const projects = await getProjects();
+---
+
+<section class="project-section">
+  <div class="breadcrumb-gap section-pd">
+    <div class="w-layout-blockcontainer container-fluid w-container">
+      <div class="project-wrapper">
+        <div class="section-heading-wrap hero">
+          <div class="section-subtitle-block">
+            <div class="section-subtitle">[  Our Projects  ]</div>
+            <div class="subtitle-overlay-block"></div>
+          </div>
+          <div class="section-title-block max-w-330">
+            <h1 class="section-title lg">Cool Real Estate Projects</h1>
+            <div class="title-overlay-block"></div>
+          </div>
+        </div>
+        <div class="project-content-block">
+          <div class="project-collection-block w-dyn-list">
+            {projects.length > 0 ? (
+              <div role="list" class="project-collection-list-two w-dyn-items">
+                {projects.map((project) => <ProjectCard project={project} />)}
+              </div>
+            ) : (
+              <EmptyState />
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

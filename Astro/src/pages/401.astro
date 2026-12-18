@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Password from '../components/sections/password/Password.astro';
+import { pageTitle } from '../config/site';
+---
+
+<BaseLayout title={pageTitle('Protected page')} description="This page is password protected." pageId="694056922557517eeeb80a04" bare noindex>
+  <Password />
+</BaseLayout>
